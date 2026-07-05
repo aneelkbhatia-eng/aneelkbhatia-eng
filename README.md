@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Aneel 👋
 
-<!--
-**aneelkbhatia-eng/aneelkbhatia-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at the University of California, Santa Cruz interested in
 
-Here are some ideas to get you started:
+- Embedded Systems
+- FPGA Design
+- Systems Programming
+- Networking
+- Software Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Languages**
+
+- C
+- C++
+- C#
+- Python
+- Java
+- JavaScript
+- Verilog
+
+**Hardware**
+
+- ESP32-C3
+- Raspberry Pi
+- Basys 3 FPGA
+
+**Tools**
+
+- Linux
+- Git
+- Cisco Packet Tracer
+- Mininet
+- OpenFlow
+- Vivado
+
+## Current Projects
+
+- 🎮 FPGA VGA Apple Game
+- 🌦 ESP32 Weather Station
+- 🌐 HTTP Proxy Server
+- 🔒 OpenFlow Firewall
