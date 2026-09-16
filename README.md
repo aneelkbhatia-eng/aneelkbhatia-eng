@@ -35,7 +35,7 @@ I'm a Computer Engineering student at the University of California, Santa Cruz i
 - OpenFlow
 - Vivado
 
-## Current Projects
+## Completed Projects
 
 - 🎮 FPGA VGA Apple Game
 - 🌦 ESP32 Weather Station
